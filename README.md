@@ -7,6 +7,8 @@ __TODO__
 ### Team Members
 * Skander Sfar Gandoura
 * Melik Bibi
+* Aymen Abdelmoumen
+* Mohammed Aziz Ayouni
 
 ### Project Supervisor
 * Alya Slimen
