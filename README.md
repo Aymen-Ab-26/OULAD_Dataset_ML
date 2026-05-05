@@ -9,6 +9,8 @@ __TODO__
 * Melik Bibi
 * Aymen Abdelmoumen
 * Mohammed Aziz Ayouni
+* Seif Chouk
+* Adem Sahli
 
 ### Project Supervisor
 * Alya Slimen
