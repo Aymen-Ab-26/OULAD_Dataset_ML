@@ -1,0 +1,133 @@
+section,item,value,column,lower_cap,upper_cap,outliers_capped,outlier_percent,min_before_scaling,max_before_scaling,method
+shape_before,rows_cols,32593 rows x 21 columns,,,,,,,,
+shape_after,rows_cols,32593 rows x 104 columns,,,,,,,,
+dropped_leakage_columns,"date_unregistration, is_active",,,,,,,,,
+target_mapping,"{'Distinction': 0, 'Fail': 1, 'Pass': 2, 'Withdrawn': 3}",,,,,,,,,
+missing_before,imd_band,1111,,,,,,,,
+missing_before,date_registration,45,,,,,,,,
+missing_before,date_unregistration,22521,,,,,,,,
+missing_before,total_clicks,3537,,,,,,,,
+missing_before,avg_clicks,3537,,,,,,,,
+missing_before,vle_days,3537,,,,,,,,
+missing_before,avg_score,6773,,,,,,,,
+missing_before,total_weight,6750,,,,,,,,
+missing_before,assessments_submitted,6750,,,,,,,,
+outlier_capping,,,studied_credits,0.0,210.0,350.0,1.0739,,,
+outlier_capping,,,date_registration,-206.5,77.5,339.0,1.0401,,,
+outlier_capping,,,total_clicks,0.0,3321.5,2451.0,7.52,,,
+outlier_capping,,,avg_clicks,0.0,6.483211575036882,426.0,1.307,,,
+outlier_capping,,,vle_days,0.0,171.5,748.0,2.295,,,
+outlier_capping,,,avg_score,0.0,141.5,0.0,0.0,,,
+outlier_capping,,,total_weight,0.0,250.0,0.0,0.0,,,
+outlier_capping,,,assessments_submitted,0.0,21.0,0.0,0.0,,,
+outlier_capping,,,age_band_midpoint,0.0,86.25,0.0,0.0,,,
+outlier_capping,,,imd_band_midpoint,0.0,150.0,0.0,0.0,,,
+outlier_capping,,,education_level_ordinal,0.0,3.5,313.0,0.9603,,,
+outlier_capping,,,clicks_per_active_day,0.0,44.03427895981088,1026.0,3.1479,,,
+outlier_capping,,,credits_per_attempt_unit,15.0,135.0,1532.0,4.7004,,,
+outlier_capping,,,weighted_score_proxy,0.0,208.125,0.0,0.0,,,
+outlier_capping,,,assessments_per_active_day,0.0,0.37557208237986267,2292.0,7.0322,,,
+outlier_capping,,,days_registered_before_start,0.0,206.5,332.0,1.0186,,,
+outlier_capping,,,log1p_total_clicks,1.1013170374496046,10.931116251669447,3788.0,11.6221,,,
+outlier_capping,,,log1p_vle_days,0.0,7.339842644349707,0.0,0.0,,,
+outlier_capping,,,log1p_studied_credits,3.0834988420381664,5.823165567731886,19.0,0.0583,,,
+scaling,,,num_of_prev_attempts,,,,,0.0,6.0,min_max_0_1
+scaling,,,studied_credits,,,,,30.0,210.0,min_max_0_1
+scaling,,,date_registration,,,,,-206.5,77.5,min_max_0_1
+scaling,,,total_clicks,,,,,0.0,3321.5,min_max_0_1
+scaling,,,avg_clicks,,,,,0.0,6.483211575036882,min_max_0_1
+scaling,,,vle_days,,,,,0.0,171.5,min_max_0_1
+scaling,,,avg_score,,,,,0.0,100.0,min_max_0_1
+scaling,,,total_weight,,,,,0.0,200.0,min_max_0_1
+scaling,,,assessments_submitted,,,,,0.0,14.0,min_max_0_1
+scaling,,,imd_band_was_missing,,,,,0.0,1.0,min_max_0_1
+scaling,,,date_registration_was_missing,,,,,0.0,1.0,min_max_0_1
+scaling,,,total_clicks_was_missing,,,,,0.0,1.0,min_max_0_1
+scaling,,,avg_clicks_was_missing,,,,,0.0,1.0,min_max_0_1
+scaling,,,vle_days_was_missing,,,,,0.0,1.0,min_max_0_1
+scaling,,,avg_score_was_missing,,,,,0.0,1.0,min_max_0_1
+scaling,,,total_weight_was_missing,,,,,0.0,1.0,min_max_0_1
+scaling,,,assessments_submitted_was_missing,,,,,0.0,1.0,min_max_0_1
+scaling,,,presentation_year,,,,,2013.0,2014.0,min_max_0_1
+scaling,,,presentation_term,,,,,0.0,1.0,min_max_0_1
+scaling,,,age_band_midpoint,,,,,17.5,60.0,min_max_0_1
+scaling,,,imd_band_midpoint,,,,,5.0,95.0,min_max_0_1
+scaling,,,education_level_ordinal,,,,,0.0,3.5,min_max_0_1
+scaling,,,clicks_per_active_day,,,,,0.0,44.03427895981088,min_max_0_1
+scaling,,,credits_per_attempt_unit,,,,,15.0,135.0,min_max_0_1
+scaling,,,weighted_score_proxy,,,,,0.0,200.0,min_max_0_1
+scaling,,,assessments_per_active_day,,,,,0.0,0.37557208237986267,min_max_0_1
+scaling,,,registered_before_course_start,,,,,0.0,1.0,min_max_0_1
+scaling,,,late_registration,,,,,0.0,1.0,min_max_0_1
+scaling,,,days_registered_before_start,,,,,0.0,206.5,min_max_0_1
+scaling,,,log1p_total_clicks,,,,,1.1013170374496046,9.82271124250884,min_max_0_1
+scaling,,,log1p_vle_days,,,,,0.0,5.659482215759621,min_max_0_1
+scaling,,,log1p_studied_credits,,,,,3.4339872044851463,5.823165567731886,min_max_0_1
+scaling,,,code_module_AAA,,,,,0.0,1.0,min_max_0_1
+scaling,,,code_module_BBB,,,,,0.0,1.0,min_max_0_1
+scaling,,,code_module_CCC,,,,,0.0,1.0,min_max_0_1
+scaling,,,code_module_DDD,,,,,0.0,1.0,min_max_0_1
+scaling,,,code_module_EEE,,,,,0.0,1.0,min_max_0_1
+scaling,,,code_module_FFF,,,,,0.0,1.0,min_max_0_1
+scaling,,,code_module_GGG,,,,,0.0,1.0,min_max_0_1
+scaling,,,code_presentation_2013B,,,,,0.0,1.0,min_max_0_1
+scaling,,,code_presentation_2013J,,,,,0.0,1.0,min_max_0_1
+scaling,,,code_presentation_2014B,,,,,0.0,1.0,min_max_0_1
+scaling,,,code_presentation_2014J,,,,,0.0,1.0,min_max_0_1
+scaling,,,gender_F,,,,,0.0,1.0,min_max_0_1
+scaling,,,gender_M,,,,,0.0,1.0,min_max_0_1
+scaling,,,region_East Anglian Region,,,,,0.0,1.0,min_max_0_1
+scaling,,,region_East Midlands Region,,,,,0.0,1.0,min_max_0_1
+scaling,,,region_Ireland,,,,,0.0,1.0,min_max_0_1
+scaling,,,region_London Region,,,,,0.0,1.0,min_max_0_1
+scaling,,,region_North Region,,,,,0.0,1.0,min_max_0_1
+scaling,,,region_North Western Region,,,,,0.0,1.0,min_max_0_1
+scaling,,,region_Scotland,,,,,0.0,1.0,min_max_0_1
+scaling,,,region_South East Region,,,,,0.0,1.0,min_max_0_1
+scaling,,,region_South Region,,,,,0.0,1.0,min_max_0_1
+scaling,,,region_South West Region,,,,,0.0,1.0,min_max_0_1
+scaling,,,region_Wales,,,,,0.0,1.0,min_max_0_1
+scaling,,,region_West Midlands Region,,,,,0.0,1.0,min_max_0_1
+scaling,,,region_Yorkshire Region,,,,,0.0,1.0,min_max_0_1
+scaling,,,highest_education_A Level or Equivalent,,,,,0.0,1.0,min_max_0_1
+scaling,,,highest_education_HE Qualification,,,,,0.0,1.0,min_max_0_1
+scaling,,,highest_education_Lower Than A Level,,,,,0.0,1.0,min_max_0_1
+scaling,,,highest_education_No Formal quals,,,,,0.0,1.0,min_max_0_1
+scaling,,,highest_education_Post Graduate Qualification,,,,,0.0,1.0,min_max_0_1
+scaling,,,imd_band_0-10%,,,,,0.0,1.0,min_max_0_1
+scaling,,,imd_band_10-20,,,,,0.0,1.0,min_max_0_1
+scaling,,,imd_band_20-30%,,,,,0.0,1.0,min_max_0_1
+scaling,,,imd_band_30-40%,,,,,0.0,1.0,min_max_0_1
+scaling,,,imd_band_40-50%,,,,,0.0,1.0,min_max_0_1
+scaling,,,imd_band_50-60%,,,,,0.0,1.0,min_max_0_1
+scaling,,,imd_band_60-70%,,,,,0.0,1.0,min_max_0_1
+scaling,,,imd_band_70-80%,,,,,0.0,1.0,min_max_0_1
+scaling,,,imd_band_80-90%,,,,,0.0,1.0,min_max_0_1
+scaling,,,imd_band_90-100%,,,,,0.0,1.0,min_max_0_1
+scaling,,,imd_band_Unknown,,,,,0.0,1.0,min_max_0_1
+scaling,,,age_band_0-35,,,,,0.0,1.0,min_max_0_1
+scaling,,,age_band_35-55,,,,,0.0,1.0,min_max_0_1
+scaling,,,age_band_55<=,,,,,0.0,1.0,min_max_0_1
+scaling,,,disability_N,,,,,0.0,1.0,min_max_0_1
+scaling,,,disability_Y,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_AAA_2013J,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_AAA_2014J,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_BBB_2013B,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_BBB_2013J,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_BBB_2014B,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_BBB_2014J,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_CCC_2014B,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_CCC_2014J,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_DDD_2013B,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_DDD_2013J,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_DDD_2014B,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_DDD_2014J,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_EEE_2013J,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_EEE_2014B,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_EEE_2014J,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_FFF_2013B,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_FFF_2013J,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_FFF_2014B,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_FFF_2014J,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_GGG_2013J,,,,,0.0,1.0,min_max_0_1
+scaling,,,course_offering_GGG_2014B,,,,,0.0,1.0,min_max_0_1
