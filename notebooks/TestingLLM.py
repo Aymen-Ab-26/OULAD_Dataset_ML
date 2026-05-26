@@ -17,7 +17,7 @@ from imblearn.over_sampling import SMOTE
 
 print("Preprocessing stack loaded successfully!")
 
-# Now the path resolves correctly regardless of where you run from
+
 df = pd.read_csv(os.path.join(script_dir, '../data/LLMpreprocessed.csv'))
 
 df = df.drop(columns =['final_result_encoded'])
