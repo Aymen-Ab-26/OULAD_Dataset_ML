@@ -1,0 +1,7 @@
+model,parameters,profile_ap,enriched_ap
+Logistic regression,{'model__C': 10},0.5916401914025753,0.7176253248019795
+Random forest,{'model__min_samples_leaf': 20},0.5883347717330348,0.7169848191329691
+AdaBoost,{'model__n_estimators': 60},0.588112741302034,0.7058400836724427
+KNN,{'model__n_neighbors': 35},0.5550308661822692,0.6887872296242159
+Decision tree,{'model__max_depth': 8},0.5475833446022979,0.6611229447265744
+Bagging,{'model__max_samples': 0.6},0.515085251843567,0.678894377563001

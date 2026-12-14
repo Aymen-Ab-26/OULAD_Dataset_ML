@@ -1,0 +1,11 @@
+{
+  "original_enrollments":32593,
+  "unknown_registration":45,
+  "eligible_enrollments":27528,
+  "eligible_students":24835,
+  "cutoff_day":27,
+  "alert_fraction":0.1,
+  "test_alerts":551,
+  "primary_family":"Logistic regression",
+  "training_missing_imd":828
+}
