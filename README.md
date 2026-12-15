@@ -1,279 +1,82 @@
 <div align="center">
 
-# Internship Management System
+# Data Preprocessing Project
 
-**From first application to approved placement, in one workspace for students, companies and universities.**
+**Comparative Analysis and Critical Evaluation of the OULAD Dataset, from raw learning records to early-risk prediction.**
 
-![Java](https://img.shields.io/badge/Java-25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.2.0-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![JavaScript](https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-[About](#about) · [Screens](#a-look-inside) · [Features](#features) · [How it works](#how-it-works) · [Architecture](#architecture) · [Team](#team)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/home-dark.webp">
-  <img alt="IMS landing page with sign-in, registration and an overview of the three user roles" src="docs/images/home-light.webp" width="900">
-</picture>
-
-[Light theme](docs/images/home-light.webp) · [Dark theme](docs/images/home-dark.webp)
+[About](#about) · [Content](#content) · [Early-risk prediction](#early-risk-prediction) · [Getting started](#getting-started) · [Team](#team)
 
 </div>
 
 ## About
 
-An internship involves three parties: the student looking for it, the company offering it and the university that has to approve it. **IMS brings all three onto one platform**, so an application can be followed from the first click to the final decision.
+This repository hosts the assets of the **Data Preprocessing Project** assigned in the academic year 2025-2026 at the **Higher Institute of Digital Engineering** (Tunis University).
 
-Companies publish offers, students apply with their documents, recruiters choose candidates, students confirm, and universities give the final approval. An internship only exists once all three sides have agreed.
-
-Trust is built in from the start. Students and recruiters are verified by an administrator of their own university or company, and each person sees only what their role allows.
+The project works on the Open University Learning Analytics Dataset (OULAD) and takes a comparative, critical look at how it can be prepared for analysis. It was later extended with an early-risk prediction experiment built on top of the preprocessing results.
 
 ### Highlights
 
-- **Three-way approval:** the recruiter, the student and the university each make their own decision.
-- **Verified members:** organizations control who acts on their behalf.
-- **No double booking:** a student cannot reserve two overlapping internships.
-- **Reusable documents:** students keep a private library of CVs, cover letters and supporting files.
-- **Stay informed:** followers hear about new offers, and in-app notifications report each decision.
-- **Built for change:** administration can be handed over, and accounts can be deleted safely.
+- **Preprocessing techniques compared:** the different approaches are implemented side by side in notebooks.
+- **A clean master dataset:** the preprocessing work produces a single, ready-to-use enrollment table.
+- **Early-risk prediction:** features from the first four weeks are compared with a profile-only baseline.
+- **Reusable utilities:** helper functions shared across the notebooks.
 
-## A look inside
+## Content
 
-### Student dashboard
-
-Students can see which applications were approved or rejected, open their internship details and browse available offers.
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/dashboard-dark.webp">
-  <img alt="Student dashboard showing an approved Financial Analyst application, a rejected application and three open offers" src="docs/images/dashboard-light.webp" width="900">
-</picture>
-
-[Light theme](docs/images/dashboard-light.webp) · [Dark theme](docs/images/dashboard-dark.webp)
-
-</div>
-
-| Find an internship offer | Review an application |
+| Directory | What it holds |
 | --- | --- |
-| [![Internship offers with keyword, location and internship type filters](docs/images/offers.webp)](docs/images/offers.webp) | [![Approved Financial Analyst Intern application with the student's motivation, CV and cover letter](docs/images/application-details.webp)](docs/images/application-details.webp) |
-| Filter open offers by keyword, location or internship type, then select **Apply** on a listing. | Open an application to check its status, read the motivation statement and view the submitted documents. |
-
-## Features
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Students
-- Search offers by keyword, location and type (internship or final-year project)
-- Follow companies and see their new offers
-- Keep a PDF library and pick a current CV
-- Apply, confirm or withdraw, and track each decision
-
-</td>
-<td width="50%" valign="top">
-
-### Company recruiters
-- Publish, edit, close, reopen and delete offers
-- Review applications and their documents
-- Accept or reject candidates
-- Cancel an internship, with a recorded reason
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Company administrators
-- Create and manage the company page
-- Verify recruiters
-- Reassign offers between recruiters
-- Transfer administration or close the organization
-
-</td>
-<td width="50%" valign="top">
-
-### University administrators
-- Create and manage the university page
-- Verify students
-- Give final approval to confirmed applications
-- Repost offers and hand over administration
-
-</td>
-</tr>
-</table>
-
-Everyone also gets email verification, profile pictures, password changes, account deletion, and light and dark themes.
-
-## How it works
-
-1. **Join.** Administrators create the university and company pages. Students and recruiters register, verify their email and wait for their organization's approval.
-2. **Publish.** A recruiter posts an offer with its type, location and dates. The company's followers are notified.
-3. **Apply.** A student applies with a CV, a cover letter and optional supporting files.
-4. **Decide.** The recruiter accepts or rejects the application.
-5. **Confirm.** The student confirms an acceptance, which reserves the internship dates.
-6. **Approve.** The university approves, and the internship is created. A rejection must include a reason.
-
-```mermaid
-stateDiagram-v2
-    direction LR
-    [*] --> PENDING : Student applies
-    PENDING --> ACCEPTED : Recruiter accepts
-    PENDING --> REJECTED : Recruiter rejects
-    ACCEPTED --> STUDENT_CONFIRMED : Student confirms
-    STUDENT_CONFIRMED --> APPROVED : University approves
-    STUDENT_CONFIRMED --> UNIVERSITY_REJECTED : University rejects
-    APPROVED --> [*] : Internship created
-```
-
-Until a final decision, the student can withdraw the application, and archiving the offer cancels it.
-
-## Architecture
-
-One Spring Boot application serves both the web pages and the JSON API. The frontend is plain HTML, CSS and JavaScript, with no build step.
-
-```mermaid
-flowchart LR
-    UI["Browser<br/>HTML, CSS, vanilla JS"] -->|"JSON, session cookie, CSRF token"| SEC
-
-    subgraph APP["Spring Boot application"]
-        SEC["Spring Security"] --> WEB["Controllers"]
-        WEB --> CTRL["Controls<br/>business rules"]
-        CTRL --> REPO["Spring Data repositories"]
-    end
-
-    REPO --> DB[("PostgreSQL")]
-    CTRL --> FILES[("Private PDF storage")]
-    CTRL --> MAIL["SMTP server"]
-```
-
-### Design patterns
-
-| Pattern | Where | Why |
-| --- | --- | --- |
-| **State** | `application/state/` | Each application status allows only its own transitions |
-| **Chain of Responsibility** | `application/submission/` | Student, offer, prior application and file checks run in order |
-| **Observer** | `offer/OfferObserver` | Followers are notified when a company publishes an offer |
-| **Factory Method** | `account/Administrator` | Each administrator type creates its own kind of organization |
-
-### Security
-
-- Deny-by-default access rules based on role and access level
-- Session authentication with CSRF protection and BCrypt password hashing
-- Single-use email verification links that expire after 24 hours
-- Uploaded documents stored outside the web root and served only after authorization
+| `code/` | Utility functions used for the project |
+| `data/` | The data we worked on, including the dataset |
+| `notebooks/` | All notebooks with the Python code for the different preprocessing techniques |
 
 <details>
 <summary><b>Project structure</b></summary>
 
 ```text
 .
-├── docs/                      # Module notes and API contracts
-│   └── images/                # README screenshots
-├── src/main/java/Internship/Management/System/
-│   ├── account/               # Users, registration, login, security, profiles
-│   ├── application/           # Applications, states, submission checks
-│   ├── document/              # PDF upload and private storage
-│   ├── internship/            # Placements and cancellation
-│   ├── notification/          # In-app notifications
-│   ├── offer/                 # Offers, browsing, following
-│   └── organization/          # Companies, universities, verification, succession
-├── src/main/resources/
-│   ├── db/                    # SQL scripts
-│   ├── static/                # HTML pages, CSS and JavaScript
-│   └── application.properties
-├── src/test/java/             # JUnit tests
-└── pom.xml
+├── code/
+│   └── util.py                                       # Shared helper functions
+├── data/
+│   ├── assessments.csv
+│   ├── courses.csv
+│   ├── studentAssessment.csv
+│   ├── studentInfo.csv
+│   ├── studentRegistration.csv
+│   ├── studentVle_subfiles/                          # studentVle split into 11 parts
+│   ├── vle.csv
+│   └── clean_master_dataset.csv                      # Output of the preprocessing
+├── notebooks/
+│   ├── classical_preprocessing.ipynb                 # Classical preprocessing techniques
+│   └── OULAD-early-risk-from-preprocessing.ipynb     # Early-risk prediction
+└── README.md
 ```
 
 </details>
 
-## API overview
+## Early-risk prediction
 
-State-changing requests need the `XSRF-TOKEN` cookie value in the `X-XSRF-TOKEN` header. `GET /api/auth/csrf` issues the cookie.
+The [main notebook](notebooks/OULAD-early-risk-from-preprocessing.ipynb) builds directly on last year's saved enrollment table. It recomputes activity and submission features using the **first four weeks** of a course and compares them with the **profile-only baseline**.
 
-<details>
-<summary><b>Authentication, registration and profile</b></summary>
+## Getting started
 
-<br>
-
-| Method | Path | Description |
-| --- | --- | --- |
-| `POST` | `/api/auth/login` | Sign in (form fields `username`, `password`) |
-| `POST` | `/api/auth/logout` | Sign out |
-| `GET` | `/api/auth/me` | Current account |
-| `POST` | `/api/registration` | Register |
-| `GET` `POST` | `/api/registration/verify` | Verify an email link |
-| `POST` | `/api/registration/resend` | Send a new link |
-| `GET` `POST` | `/api/profile` | Read or update the profile |
-| `POST` | `/api/profile/password` | Change password |
-| `GET` `POST` | `/api/profile/picture` | Read or upload the picture |
-| `POST` | `/api/accounts/me/delete` | Delete the account |
-
-</details>
-
-<details>
-<summary><b>Offers, following and reposts</b></summary>
-
-<br>
-
-| Method | Path | Description |
-| --- | --- | --- |
-| `GET` | `/api/offers` | Browse offers (`?page=` for 10 per page) |
-| `GET` | `/api/offers/{id}` | Offer details |
-| `POST` | `/api/offers` | Publish an offer |
-| `POST` | `/api/offers/{id}/edit` · `close` · `reopen` · `delete` | Manage an offer |
-| `GET` `POST` | `/api/offers/reassign` | Reassign offers |
-| `GET` | `/companies/following` | Followed companies |
-| `POST` | `/companies/{id}/follow` · `unfollow` | Follow or unfollow |
-| `POST` | `/universities/{id}/reposts` | Repost an offer |
-
-</details>
-
-<details>
-<summary><b>Applications, internships and documents</b></summary>
-
-<br>
-
-| Method | Path | Description |
-| --- | --- | --- |
-| `GET` `POST` | `/api/applications` | List or submit (multipart) |
-| `GET` | `/api/applications/form?offerId=` | Submission form data |
-| `GET` | `/api/applications/{id}` | Application details |
-| `POST` | `/api/applications/{id}/decision` | Recruiter or university decision |
-| `POST` | `/api/applications/{id}/confirm` · `withdraw` | Student actions |
-| `GET` | `/api/internships` · `/api/internships/{id}` | List or view internships |
-| `POST` | `/api/internships/{id}/cancel` | Cancel with a reason |
-| `GET` | `/documents` | My documents |
-| `POST` | `/documents/upload` | Upload a PDF |
-| `POST` | `/documents/{id}/select-cv` · `delete` | Set current CV or delete |
-
-</details>
-
-<details>
-<summary><b>Organizations and notifications</b></summary>
-
-<br>
-
-| Method | Path | Description |
-| --- | --- | --- |
-| `GET` | `/organizations/data` | Organization page data |
-| `POST` | `/organizations/create` · `edit` · `delete` | Manage the organization |
-| `GET` | `/organizations/members` · `member-requests` | Members and pending requests |
-| `GET` | `/organizations/successors` | Succession candidates |
-| `GET` | `/api/institutional-verification/requests` | Verification queue |
-| `POST` | `/api/institutional-verification/requests/{userId}/decision` | Approve or reject a member |
-| `GET` | `/notifications/data` | My notifications |
-| `POST` | `/notifications/{id}/delete` | Delete a notification |
-
-</details>
-
-Further reading: [accounts](docs/M1_CONTEXT.md) · [application management](docs/M2_APPLICATION_MANAGEMENT.md) · [internship management](docs/M5_INTERNSHIP_MANAGEMENT.md) · [account deletion API](docs/SD20_REST_API.md)
+To run the notebooks, download the [original UCI OULAD archive](https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset) and save it as `data/oulad-data.zip`.
 
 ## Team
 
-Built as a Software Design and Architecture course project by:
+Built by the students of the Data Preprocessing course:
 
-**Aymen Abdelmoumen** · **[Skander Sfar Gandoura](https://github.com/JavaSkan)** · **Melik Bibi** · **Mohamed Aziz Ayouni** · **Sara Hamdaoui**
+**[Skander Sfar Gandoura](https://github.com/JavaSkan)** · **Melik Bibi** · **Aymen Abdelmoumen** · **Mohammed Aziz Ayouni** · **Sara Hamdaoui**
+
+### Project supervisor
+
+**Alya Slimen**
+
+## Dataset credits
+
+Kuzilek, J., Hlosta, M., & Zdrahal, Z. (2015). *Open University Learning Analytics dataset*. UCI Machine Learning Repository. [doi.org/10.24432/C5KK69](https://doi.org/10.24432/C5KK69), licensed under CC BY 4.0.
