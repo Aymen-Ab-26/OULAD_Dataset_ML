@@ -1,9 +1,0 @@
-features,outcome,alerted,missed_or_unalerted
-Profile only,Fail,193,1184
-Profile only,Withdrawn,189,864
-Profile only,Pass,154,2322
-Profile only,Distinction,15,586
-Profile + activity + submissions,Fail,259,1118
-Profile + activity + submissions,Withdrawn,208,845
-Profile + activity + submissions,Pass,77,2399
-Profile + activity + submissions,Distinction,7,594
