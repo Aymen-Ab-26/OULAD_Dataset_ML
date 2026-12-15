@@ -34,11 +34,22 @@ def delete_subfiles():
 # Returns the total lines as if it was read from the original file (studentVle.csv).
 def reconstruct_large_file() -> str:
     from pathlib import Path
-    subfiles_paths = [str(f) for f in Path(SUBFILES_DIRECTORY).iterdir() if f.is_file()]
-    print(subfiles_paths)
-    output = ""
-    for path in subfiles_paths:
-        with open(path,"r") as subfile:
-            #output += "".join(subfile.readlines()[1 if name.find("1") != -1 else 0:])
-            output += "".join(subfile.readlines())
-    return output
+    subfiles = sorted(
+        Path(SUBFILES_DIRECTORY).glob("studentVle*.csv"),
+        key=lambda path: int(path.stem.removeprefix("studentVle")),
+    )
+    if not subfiles:
+        raise FileNotFoundError(f"No studentVle CSV parts found in {SUBFILES_DIRECTORY}")
+
+    with subfiles[0].open(encoding="utf-8-sig") as first:
+        header = first.readline()
+        parts = [header, first.read()]
+
+    for path in subfiles[1:]:
+        with path.open(encoding="utf-8-sig") as subfile:
+            first_line = subfile.readline()
+            # Some versions of the split files do not repeat the header.
+            if first_line != header:
+                parts.append(first_line)
+            parts.append(subfile.read())
+    return "".join(parts)
